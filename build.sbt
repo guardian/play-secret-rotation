@@ -31,7 +31,7 @@ lazy val `aws-parameterstore-secret-supplier-base` =
   project.in(file("aws-parameterstore/secret-supplier")).settings(baseSettings).dependsOn(core)
 
 val awsSdkForVersion = Map(
-  2 -> "software.amazon.awssdk" % "ssm" % "2.57.3"
+  2 -> "software.amazon.awssdk" % "ssm" % "2.57.13"
 )
 
 def awsParameterStoreWithSdkVersion(version: Int)=
