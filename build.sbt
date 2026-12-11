@@ -12,7 +12,7 @@ lazy val baseSettings = Seq(
 )
 
 val jacksonOverride = "com.fasterxml.jackson.core" % "jackson-core" % "2.23.0"
-val jacksonDatabindOverride = "com.fasterxml.jackson.core" % "jackson-databind" % "2.22.3"
+val jacksonDatabindOverride = "com.fasterxml.jackson.core" % "jackson-databind" % "2.23.0"
 
 // CVE-2026-102554: uncontrolled memory allocation during deserialisation.
 val guavaOverride = "com.google.guava" % "guava" % "33.7.2-jre"
